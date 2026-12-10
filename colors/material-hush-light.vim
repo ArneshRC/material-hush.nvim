@@ -214,6 +214,10 @@ if has('nvim')
   hi NvimTreeGitNew guifg=#6a6c47 ctermfg=2 gui=NONE cterm=NONE
   hi NvimTreeGitDeleted guifg=#905b68 ctermfg=1 gui=NONE cterm=NONE
   hi NvimTreeWindowPicker guifg=#181818 ctermfg=NONE guibg=#d2bfc3 ctermbg=NONE gui=bold cterm=bold
+  hi WindowPickerStatusLine guifg=#f5f5f4 ctermfg=NONE guibg=#d2bfc3 ctermbg=NONE gui=bold cterm=bold
+  hi WindowPickerStatusLineNC guifg=#f5f5f4 ctermfg=NONE guibg=#d2bfc3 ctermbg=NONE gui=bold cterm=bold
+  hi WindowPickerWinBar guifg=#f5f5f4 ctermfg=NONE guibg=#d2bfc3 ctermbg=NONE gui=bold cterm=bold
+  hi WindowPickerWinBarNC guifg=#f5f5f4 ctermfg=NONE guibg=#d2bfc3 ctermbg=NONE gui=bold cterm=bold
   hi IlluminatedWordText guibg=#ebebea ctermbg=NONE gui=NONE cterm=NONE
   hi IlluminatedWordRead guibg=#ebebea ctermbg=NONE gui=NONE cterm=NONE
   hi IlluminatedWordWrite guibg=#ebebea ctermbg=NONE gui=NONE cterm=NONE

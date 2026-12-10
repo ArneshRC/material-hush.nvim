@@ -38,6 +38,7 @@ M.dark = {
     nvim_tree = {
         bg = '#1c1c1c',
         picker_bg = '#aa7d88',
+        picker_fg = '#1c1c1c',
     },
 
     -- bufferline.nvim
@@ -81,6 +82,7 @@ M.light = {
     nvim_tree = {
         bg = '#f5f5f4',
         picker_bg = '#d2bfc3',
+        picker_fg = '#f5f5f4',
     },
 
     bufferline = {
